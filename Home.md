@@ -43,13 +43,13 @@ http://localhost:9090/api/v1/products/category/Electronics => GET Method
 
 ---------------------------
 
-### id에 해당하는 product 정보 수정(아래 사진에서는 id가 1번인 product를 정보 수정하였다)
+### id에 해당하는 product 정보 수정(아래 사진에서는 id가 1인 product를 정보 수정하였다)
 
 http://localhost:9090/api/v1/products/1 => PUT Method
 
 <img src="https://user-images.githubusercontent.com/48197531/84901154-091bb980-b0e6-11ea-91a8-9379c90d74ab.png" width="40%"></img>
 
-### id가 1번인 product 정보가 수정된 것을 확인
+### id가 1인 product 정보가 수정된 것을 확인
 
 http://localhost:9090/api/v1/products => GET Method
 

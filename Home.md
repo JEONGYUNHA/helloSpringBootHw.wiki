@@ -69,7 +69,7 @@ http://localhost:9090/api/v1/products/1 => DELETE Method
 
 ---------------------------------------
 
-spring boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보
+### spring boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보
 
       방법 : application.properties 파일에 
         -> management.endpoints.web.exposure.include= mappings 추가

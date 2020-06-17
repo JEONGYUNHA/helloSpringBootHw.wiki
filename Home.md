@@ -1,5 +1,17 @@
 # Webframework2 Homework3 report
 
+## data.sql를 이용하여 데이터베이스에 미리 10개 이상의 product 생성하기
+
+src/main/resources에 data.sql을 만든 후 다음과 같은 sql문을 미리 작성한다.
+
+     insert into productTable(name, category, price, manufacturer, unitInStock, description) values ("노트북", "Notebook", 1000000, "LG", 50, "LG gram")
+     insert into productTable(name, category, price, manufacturer, unitInStock, description) values ("운동화", "stuff", 130000, "나이키", 200, "에어맥스")
+
+application.properties 파일에 spring.jpa.hibernate.ddl-auto=create를 넣어주면 자동으로 데이터 삽입이 잘 이뤄지는 것을 볼 수 있다.
+ 
+
+--------------------------
+ 
 ## Spring boot를 사용하여 만든 Product에 대한 CRUD를 제공하는 프로젝트를 Postman을 사용하여 확인 해본 결과
 
 --------------------------------------------------

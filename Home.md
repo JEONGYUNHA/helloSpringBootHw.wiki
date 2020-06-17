@@ -4,7 +4,7 @@
 
 --------------------------------------------------
 
- 데이터베이스의 모든 레코드 조회
+ ### 데이터베이스의 모든 레코드 조회
 
  http://localhost:9090/api/v1/products  => GET Method
 
@@ -12,14 +12,14 @@
 
 ---------------------------
 
-새로운 product 추가
+### 새로운 product 추가
 
 http://localhost:9090/api/v1/products => POST Method
 
 <img src="https://user-images.githubusercontent.com/48197531/84901537-94954a80-b0e6-11ea-9582-f4ff11ecfe0a.png" width="40%"></img>
 
 
-추가된 product 확인 -> 11, 12번째 product 추가
+### 추가된 product 확인 -> 11, 12번째 product 추가
 
 http://localhost:9090/api/v1/products  => GET Method
 
@@ -27,7 +27,7 @@ http://localhost:9090/api/v1/products  => GET Method
 
 ------------------------------------
 
-id에 해당되는 product 보기
+### id에 해당되는 product 보기
 
 http://localhost:9090/api/v1/products/5 => GET Method
 
@@ -35,7 +35,7 @@ http://localhost:9090/api/v1/products/5 => GET Method
 
 ----------------------------------------
 
-category에 해당되는 product 보기 (아래 사진에서는 Electronics에 해당되는 product들을 확인한다)
+### category에 해당되는 product 보기 (아래 사진에서는 Electronics에 해당되는 product들을 확인한다)
 
 http://localhost:9090/api/v1/products/category/Electronics => GET Method
 
@@ -43,13 +43,13 @@ http://localhost:9090/api/v1/products/category/Electronics => GET Method
 
 ---------------------------
 
-id에 해당하는 product 정보 수정(아래 사진에서는 id가 5번인 product를 정보 수정하였다)
+### id에 해당하는 product 정보 수정(아래 사진에서는 id가 1번인 product를 정보 수정하였다)
 
-http://localhost:9090/api/v1/products/5 => PUT Method
+http://localhost:9090/api/v1/products/1 => PUT Method
 
 <img src="https://user-images.githubusercontent.com/48197531/84901154-091bb980-b0e6-11ea-91a8-9379c90d74ab.png" width="40%"></img>
 
------------------------------------
+### id가 1번인 product 정보가 수정된 것을 확인
 
 http://localhost:9090/api/v1/products => GET Method
 
@@ -57,10 +57,13 @@ http://localhost:9090/api/v1/products => GET Method
 
 --------------------------------------
 
+### id가 1인 product를 삭제
+
 http://localhost:9090/api/v1/products/1 => DELETE Method
 
 <img src="https://user-images.githubusercontent.com/48197531/84901167-0d47d700-b0e6-11ea-9b36-abc8169ea072.png" width="40%"></img>
 
+### id가 1인 product 삭제 확인
 
 <img src="https://user-images.githubusercontent.com/48197531/84901173-0f119a80-b0e6-11ea-882c-3c34c2e4ca00.png" width="40%"></img>
 
